@@ -14,3 +14,8 @@ Welcome to the MSN-meeting-notes wiki!
 # 2021/12/23 meeting notes
 1. 联邦学习多调研，确定创新方向，往隐私、clients选择等做。搞清楚边缘联邦学习目前的程度
 2. 健康码再找找问题事件的hashtag，补充突发疫情下健康码管理
+# 2021/12/30 meeting notes
+1. 健康码建图
+2. 健康码的回归分析多加变量
+3. 用瞿老师推荐算法尽量跑出结果
+4. 流量论文英文
