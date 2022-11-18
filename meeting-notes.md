@@ -34,3 +34,9 @@ Welcome to the MSN-meeting-notes wiki!
 1. 使用简单的数据集跑出波动小的曲线图结果
 2. 尝试其他可穿戴数据集，使得我们提出的方法有明显的效果提升
 3. 独立同分布、非独立同分布场景下的对比
+# 2022/11/18 meeting notes
+1. 为churn实验结果描写实验报告
+2. 健康码论文画大图，related work添加内容
+3. social-ware 联邦学习用在车问题或cloudyfl
+4. cloudyfl可以考虑第三个贡献变成如何生成trustzone（隐私和优化问题角度）
+5. 心率预测xgboost联邦学习实验
