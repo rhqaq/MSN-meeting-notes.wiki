@@ -39,4 +39,4 @@ Welcome to the MSN-meeting-notes wiki!
 2. 健康码论文画大图，related work添加内容
 3. social-ware 联邦学习用在车问题或cloudyfl
 4. cloudyfl可以考虑第三个贡献变成如何生成trustzone（隐私和优化问题角度）
-5. 心率预测xgboost联邦学习实验
+5. 进行心率预测xgboost联邦学习实验
