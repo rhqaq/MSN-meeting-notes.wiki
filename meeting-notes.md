@@ -40,3 +40,9 @@ Welcome to the MSN-meeting-notes wiki!
 3. social-ware 联邦学习用在车问题或cloudyfl
 4. cloudyfl可以考虑第三个贡献变成如何生成trustzone（隐私和优化问题角度）
 5. 进行心率预测xgboost联邦学习实验
+# 2022/12/13 meeting notes 
+1. 将心率数据按设备和时间流断点划分
+2.体现单一client训练出的模型在其他client中的数据表现不好
+3.修改健康码论文中的图，将吸引人的部分表现出来，说明研究对象和研究亮点结论
+#  2022/12/31 meeting notes
+1. 根据高心率和低心率进行两个模型的联邦学习来提高效果
